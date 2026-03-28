@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f5e6c8; /* warm parchment/fantasy tone */
+}
+
+/* Header */
+header {
+    background-color: #e0c442; /* golden castle theme */
+    display: flex;
+    padding: 13px 40px;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.logo {
+    border: 1px solid #c0be31;
+    color: #130f0f;
+    font-size: 40px;
+    font-weight: bold;
+    position: absolute;
+    margin-top: 30px;
+    text-align: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    font-size: 20px;
+    margin-left: 400px;
+    position: absolute;
+    top: 0;
+    margin-top: 40px;
+}
+
+nav ul li a {
+    color: #050101;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+img {
+    height: 80px;
+    margin-left: 450px;
+}
+
+/* Hero Section */
+.hero {
+    background: url('gif.gpj.gif') no-repeat center center/cover;
+    height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-text {
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgba(0, 0, 0, 0.3); /* semi-transparent overlay for readability */
+}
+
+.hero h1 {
+    font-size: 100px;
+    text-align: center;
+}
+
+.hero p {
+    font-size: 18px;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background: #e0e0d5;
+    color: black;
+    padding: 15px 20px;
+    text-decoration: none;
+    margin-top: 10px;
+    border-radius: 30px;
+}
+
+/* Content / Biography Section */
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 50px 20px;
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.Biography {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #fff;
+    font-size: 36px;
+}
+
+.box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.box1, .box2, .box3 {
+    background-color: rgba(177, 111, 81, 0.6);
+    border: 3px solid sienna;
+    border-radius: 10px;
+    width: 500px;
+    height: 500px;
+    padding: 20px;
+    padding-top: 100px;
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.2);
+    color: #fff;
+    text-align: center;
+    background-size: cover;
+    background-position: center;
+}
+
+.box1 {
+    background-image: url('image1.jpg');
+}
+
+.box2 {
+    background-image: url('image2.jpg');
+}
+
+.box3 {
+    background-image: url('image3.jpg');
+}
+
+.box1 h2, .box2 h2, .box3 h2 {
+    margin-bottom: 20px;
+}
+
+/* Works / Gallery Section */
+.works {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+    background-color: #d8b457; /* earthy magical tone */
+}
+
+.works-text {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.lover, .reputation, .showgirl {
+    width: 250px;
+    height: 500px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px rgba(0,0,0,0.1);
+    background-size: cover;
+    background-position: center;
+}
+
+.lover { background-image: url('character1.jpg'); }
+.reputation { background-image: url('character2.jpg'); }
+.showgirl { background-image: url('character3.jpg'); }
+
+/* About Section */
+.about {
+    background-color: #cfb775; /* warm golden hue */
+    padding: 50px 20px;
+    text-align: center;
+    background-image: url('pig.gif');
+    background-size: cover;
+    background-position: center;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 40px;
+}
+
+.about-text {
+    flex: 1;
+    text-align: left;
+}
+
+.about-text h2 {
+    font-size: 40px;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    font-size: 18px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.about-text button {
+    background: #000;
+    color: #d3cbad75;
+    padding: 15px 20px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.about-image {
+    flex: 1;
+    text-align: center;
+}
+
+.about-image img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Contact Section */
+.contact {
+    background: url('tommy.jpg') no-repeat center center/cover;
+    padding: 60px 20px;
+    text-align: center;
+    height: 800px;
+}
+
+.contact-content {
+    max-width: 600px;
+    margin: auto;
+    padding: 20px;
+    background-color: rgba(0,0,0,0.3);
+    border-radius: 10px;
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+}
+
+.contact h2 {
+    font-size: 28px;
+    color: #ffdd57; /* golden for readability */
+    margin-bottom: 15px;
+}
+
+.contact p {
+    font-size: 16px;
+    color: #fff;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px solid #f3e7db;
+    font-size: 16px;
+}
+
+form button {
+    background-color: sienna;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background-color: #6a4028;
+}
+
+.contact-info p {
+    font-size: 16px;
+    color: #fff;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer p {
+    background-color: #f3f0f0;
+    color: #080000;
+    text-align: center;
+    padding: 10px;
+}
